@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checkedOn": "2026-11-27",
+  "checkedOn": "2026-11-28",
   "requirements": {
     "file": "requirements.json",
-    "sha256": "0c2d0883c8c81788838a952759d6a44a9ed391e2fa78d41081af02cbad7aa489",
+    "sha256": "d6ff5cef6d74b4c083f9e92286d599d29fe1dbd0b6ff9394004bc84eb23f766a",
     "bytes": 23294,
     "count": 16
   }
